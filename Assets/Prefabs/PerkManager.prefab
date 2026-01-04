@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3548516749150618974
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 494527408446929867}
+  - component: {fileID: 1710271976081716113}
+  m_Layer: 0
+  m_Name: PerkManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &494527408446929867
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3548516749150618974}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1710271976081716113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3548516749150618974}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2419cfe5a3464f15bbb7ce35be728c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  player: {fileID: 0}
+  kickbackRadius: 3
+  levelUpWindowDelay: 0.5
+  LevelUpWindow: {fileID: 0}
+  perkCategories:
+  - categoryName: baseDamage
+    perksSO:
+    - {fileID: 11400000, guid: a0baa0c4f7d6642e388b8808eae47926, type: 2}
+    - {fileID: 11400000, guid: c0cf4e60ccd5a4141ade68d2accbf15d, type: 2}
+    - {fileID: 11400000, guid: d274b486400a246c0b56f57a199f8e9c, type: 2}
+    isAvailable: 0
+  - categoryName: criticalChance
+    perksSO:
+    - {fileID: 11400000, guid: 3fbfff68dadbd4424bbaa4152a3e870c, type: 2}
+    - {fileID: 11400000, guid: 2471031622ef4474da41dd5e77d57a38, type: 2}
+    - {fileID: 11400000, guid: d927d2434f4374819a2c0941d8511fe6, type: 2}
+    isAvailable: 0
+  - categoryName: criticalMultiplier
+    perksSO:
+    - {fileID: 11400000, guid: 4de456ded57cd4f3faa926085c805189, type: 2}
+    - {fileID: 11400000, guid: 1aaddb878edbf4771ae16c6fabf1856c, type: 2}
+    - {fileID: 11400000, guid: a6250965cde3d411dbdaf36e9c8b5d15, type: 2}
+    isAvailable: 0
+  - categoryName: fireRate
+    perksSO:
+    - {fileID: 11400000, guid: e339bd5cff662426bab2a978d57ae4b6, type: 2}
+    - {fileID: 11400000, guid: ce0d346d34f994f57b0ea805411b8b2c, type: 2}
+    - {fileID: 11400000, guid: e60333e0b923a42acb2f1d18c1fbd832, type: 2}
+    isAvailable: 0
+  - categoryName: damageMultiplier
+    perksSO:
+    - {fileID: 11400000, guid: ec716b6df6b054c2098938b73eea30b7, type: 2}
+    - {fileID: 11400000, guid: be13cd042bf8744cdbcc058d0c36240e, type: 2}
+    - {fileID: 11400000, guid: 924e1dc582ca941df9bca2a184aee45d, type: 2}
+    isAvailable: 0
+  - categoryName: IncreaseMaxHealth
+    perksSO:
+    - {fileID: 11400000, guid: d1aa69ae8e4b54f22a31ecbf8b60851c, type: 2}
+    - {fileID: 11400000, guid: f4217f5dd438946a59d88cb739a5c724, type: 2}
+    - {fileID: 11400000, guid: a1c667e0e04dd4387b0127c89c3adb88, type: 2}
+    isAvailable: 1
+  - categoryName: IncreaseSpeed
+    perksSO:
+    - {fileID: 11400000, guid: 37c81e6fda7354b06a7e7e7762e6d99b, type: 2}
+    - {fileID: 11400000, guid: dfe36fcaec0c04088a3a8be3b53662c5, type: 2}
+    - {fileID: 11400000, guid: 5c0faafb5b7fb49208a9daeace395996, type: 2}
+    isAvailable: 1
+  - categoryName: IncreasePullDistance
+    perksSO:
+    - {fileID: 11400000, guid: 82a71f8327f5b4f489cf387dbf0523a6, type: 2}
+    - {fileID: 11400000, guid: 5e0582e02c4d94859bef5a83bf4eabe3, type: 2}
+    - {fileID: 11400000, guid: 739ba85785fb34a3883c9f4cbca22c95, type: 2}
+    isAvailable: 1
+  - categoryName: Decrease HP Regen Time
+    perksSO:
+    - {fileID: 11400000, guid: 5a66954f1ffd8484f8f205c42ea6df07, type: 2}
+    - {fileID: 11400000, guid: b0dfd89da5b2749d7b4dec0db1b3fdc4, type: 2}
+    - {fileID: 11400000, guid: 7bbe7f77eda674e558fa53f49b782213, type: 2}
+    isAvailable: 1

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f636a3a00f4e1475f80a14a3e6fe1bc2, type: 3}
+  m_Name: WeaponSO_EnemyGun
+  m_EditorClassIdentifier: 
+  prefab: {fileID: 274216785881785404, guid: 66eebf2c2c8d643c480385745fde0b6e, type: 3}
+  weaponName: Enemy Gun
+  baseFireRate: 1
+  baseDamage: 0
+  range: 10
+  baseMagazineAmmo: 7
+  baseReloadTime: 1
+  baseMaxTargetsPierce: 3
+  aimingAngleThreshold: 60
+  rotationSpeed: 20
+  targetLayerMask:
+    serializedVersion: 2
+    m_Bits: 8
+  hittableLayerMask:
+    serializedVersion: 2
+    m_Bits: 584
+  fireSound: {fileID: 0}
+  weaponImage: {fileID: 0}

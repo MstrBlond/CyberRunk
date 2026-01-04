@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41f025b1b248b40e0acd77ad0fc44d1d, type: 3}
+  m_Name: IncreaseKnivesDamage_1
+  m_EditorClassIdentifier: 
+  perkType: 4
+  perkName: "\u041E\u0441\u0442\u0440\u044B\u0435 \u041D\u043E\u0436\u0438 1"
+  perkDescription: "+10 \u043A \u0443\u0440\u043E\u043D\u0443 \u043D\u043E\u0436\u0435\u0439"
+  icon: {fileID: 21300000, guid: f5e9369e6ef6b4e8ab60df44729775fc, type: 3}
+  perkLevel: 0
+  categoriesToUnlock: []
+  modifierType: 2
+  increment: 10

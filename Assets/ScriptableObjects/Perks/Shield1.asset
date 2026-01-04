@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 611aa7ea4dbad402baf0780e06d5b807, type: 3}
+  m_Name: Shield1
+  m_EditorClassIdentifier: 
+  perkName: Shield
+  perkDescription: Protects you from attacks. Requires time to recharge.
+  icon: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  shieldAmount: 30
+  shieldPrefab: {fileID: 3815611442092806428, guid: c82a5469102664f41a882e74ebda4678, type: 3}

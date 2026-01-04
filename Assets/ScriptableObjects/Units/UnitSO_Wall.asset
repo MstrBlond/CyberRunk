@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bf2d3d542b45400c876d24582f6fb10, type: 3}
+  m_Name: UnitSO_Wall
+  m_EditorClassIdentifier: 
+  unitName: Wall
+  maxHealthAmountMax: 500
+  isIndestructable: 1
+  speed: 0
+  meleeDamage: 0
+  baseAimingRange: 0
+  radiusOfSight: 0
+  thicknessLayers: 3
+  bloodParticles: {fileID: 6628994924837497937, guid: 3374bbc94d797467a8c468cb59f11a5c, type: 3}
+  isHero: 0

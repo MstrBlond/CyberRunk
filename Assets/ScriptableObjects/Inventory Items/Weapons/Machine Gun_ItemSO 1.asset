@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e80d58ec04294781ae395a6eb916473, type: 3}
+  m_Name: Machine Gun_ItemSO 1
+  m_EditorClassIdentifier: 
+  type: 0
+  itemName: Uzi
+  icon: {fileID: 21300000, guid: 9c8f0343271ad49c6a40f89ac58bdef5, type: 3}
+  itemPrefab: {fileID: 7765779851613488811, guid: 37e504f75617942539bafd431e2190eb, type: 3}
+  details: {fileID: 11400000, guid: 4199c2f8c4ab4452e85d0f1acb103d1f, type: 2}
